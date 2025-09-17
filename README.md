@@ -1,4 +1,4 @@
-- Data Scientist/ML Engineer (3+ yrs).  
+- *Data Scientist/ML Engineer (3+ yrs).*  
 - I build reproducible analytics and ML systems with a focus on LC-MS/MS proteomics, probabilistic modeling, and recommender systems. 
 - Strong on Python, DuckDB/Polars, scikit-learn/PyTorch, and MLOps (Poetry/Conda, Docker/K8s, VS Code + JupyterHub). 
 - Open to collaborations and interesting datasets.
