@@ -1,8 +1,7 @@
-- 👋 Hi, I’m @elephantoid
-- 👀 I’m interested in Data science and ML architecture
-- 🌱 I’m currently working on bioinfomatics field.
-- 💞️ I’m looking to collaborate on other scientists
-- 📫 How to reach me ...
+- Data Scientist/ML Engineer (3+ yrs).  
+- I build reproducible analytics and ML systems with a focus on LC-MS/MS proteomics, probabilistic modeling, and recommender systems. 
+- Strong on Python, DuckDB/Polars, scikit-learn/PyTorch, and MLOps (Poetry/Conda, Docker/K8s, VS Code + JupyterHub). 
+- Open to collaborations and interesting datasets.
 
 <!---
 elephantoid/elephantoid is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
