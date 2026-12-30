@@ -1,9 +1,18 @@
-- *Data Scientist/ML Engineer (3+ yrs).*  
-- I build reproducible analytics and ML systems with a focus on LC-MS/MS proteomics, probabilistic modeling, and recommender systems. 
-- Strong on Python, DuckDB/Polars, scikit-learn/PyTorch, and MLOps (Poetry/Conda, Docker/K8s, VS Code + JupyterHub). 
-- Open to collaborations and interesting datasets.
+# Data Scientist & ML Engineer
 
-<!---
-elephantoid/elephantoid is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-You can click the Preview link to take a look at your changes.
---->
+I am interested in reproducible machine learning experiments,
+LLM agents, evaluation systems, and scientific ML.
+
+## Selected Projects
+
+- [MLOps Practice](https://github.com/elephantoid/mlops_practice)
+  — ML experimentation, model serving, and drift monitoring.
+- [Comprehension Debt](https://github.com/elephantoid/comprehension-debt)
+  — A multi-agent learning and assessment plugin.
+- [BioCatalyst Quant](https://github.com/elephantoid/biocatalyst-quant)
+  — Research architecture and reproducibility design (work in progress).
+
+## Technical interests
+- Python, PyTorch, graph neural networks
+- Reproducible ML experimentation and evaluation
+- Agent engineering and AI safety
